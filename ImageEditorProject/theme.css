@@ -1,0 +1,19 @@
+:root{
+    /* bg color */
+    --primary-bg-color:#3b3e46;
+    --secondary-bg-color:#b3aaaa;
+    --active-bg-color:#04112e;
+    --danger-bg-color:red;
+    --success-bg-color:rgb(11, 139, 11);
+    --accent-bg-color:#2e2f31;
+
+    /* color */
+
+    --primary-text-color:#ffff;
+
+    /* font sizes*/
+    --font-sm:0.5rem;
+    --font-md:1rem;
+    --font-lg:1.5rem;
+    --font-2xl:2rem;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <section>
+            <div class="left">
+                <div class="top">
+                    <label id="image-container" for="image-select">
+                        Choose Image
+                        <input type="file" id="image-select" hidden>
+                    </label>
+                    <button class="btn" id="reset-btn">Reset</button>
+                    <button class="btn" id="download-btn">Download</button>
+                </div>
+                <div class="bottom">
+                    <div class="placeholder">
+                        <p id="text">click to choose image button and select image...</p>
+                        <i class="ri-image-add-line" id="image-icon"></i>
+                    </div>
+                     <canvas class="image-canvas"></canvas>
+                </div>
+            </div>
+            <div class="right">
+                <p>Filter</p>
+               <div class="filters">
+                 <!-- making filter options dynamically   -->
+               </div>
+               <h2 style="margin-top: 10px;">Presets</h2>
+               <div class="presets"></div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
